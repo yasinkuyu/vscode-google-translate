@@ -97,6 +97,6 @@
 		"@types/mocha": "^2.2.42"
 	},
 	"dependencies": {
-		"clipboardy": "^1.2.3"
+		"clipboardy": "^5.3.2"
 	}
 }
